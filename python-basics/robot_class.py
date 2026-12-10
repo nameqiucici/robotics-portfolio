@@ -8,11 +8,11 @@ class Robot:
 
     def move(self, steps):
         # TODO：每走一步电量-1；电量不够就提示"电量不足"，别扣成负数
-        if self.battery - steps != 0:
+        if self.battery - steps >= 0:
             self.battery = self.battery- steps
             print(f"{self.name},走了{steps}步，目前电量{self.battery}")
         else:
-            print(f"f{self.name}电量不足。目前剩余电量为{self.battery}")
+            print(f"{self.name}电量不足。目前剩余电量为{self.battery}")
 
 
 
